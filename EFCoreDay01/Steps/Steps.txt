@@ -1,0 +1,6 @@
+﻿Create Project
+Install Microsoft.EntityFrameworkCore.SqlServer
+Create Folder Models
+Create Folder Context
+Models => Class => Tables DB
+Context => Custom Context => EFRunTime
