@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCoreDay01", "EFCoreDay01\EFCoreDay01.csproj", "{AA9A7349-5202-40EF-A88D-39EE0A74191E}"
 EndProject
@@ -18,6 +18,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCoreDay02.Self", "EFCoreDay02.Self\EFCoreDay02.Self.csproj", "{BE8F8460-1ED8-4CF7-B9C6-69A8093FDEE8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCoreDay02.Project", "EFCoreDay02.Project\EFCoreDay02.Project.csproj", "{E5D707C2-0FD3-409A-AA48-FADA815E7E1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCoreDay03.DbFirstProject", "EFCoreDay03.DbFirstProject\EFCoreDay03.DbFirstProject.csproj", "{2E75FA61-235B-4B0D-89C1-5BA57526BABC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -57,6 +59,10 @@ Global
 		{E5D707C2-0FD3-409A-AA48-FADA815E7E1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E5D707C2-0FD3-409A-AA48-FADA815E7E1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E5D707C2-0FD3-409A-AA48-FADA815E7E1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E75FA61-235B-4B0D-89C1-5BA57526BABC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E75FA61-235B-4B0D-89C1-5BA57526BABC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E75FA61-235B-4B0D-89C1-5BA57526BABC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E75FA61-235B-4B0D-89C1-5BA57526BABC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

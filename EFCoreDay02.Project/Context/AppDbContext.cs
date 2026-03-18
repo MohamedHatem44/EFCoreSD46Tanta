@@ -1,6 +1,7 @@
 ﻿using EFCoreDay02.Project.Configuration;
 using EFCoreDay02.Project.Models;
 using Microsoft.EntityFrameworkCore;
+using System.ComponentModel.DataAnnotations;
 
 namespace EFCoreDay02.Project.Context
 {
@@ -50,6 +51,27 @@ namespace EFCoreDay02.Project.Context
 
             // Identity Tables
             base.OnModelCreating(modelBuilder);
+
+            // Where(IsDeleted == false)
+            //modelBuilder.Entity<Instructor>().HasQueryFilter(i => !i.IsDeleted);
+        }
+        /*------------------------------------------------------------------*/
+        public override int SaveChanges()
+        {
+            // Validation before saving
+            var enitites = from e in ChangeTracker.Entries()
+                           where e.State == EntityState.Modified || e.State == EntityState.Added
+                           select e.Entity;
+
+            foreach (var item in enitites)
+            {
+                // Validate
+                var validationContext = new ValidationContext(item);
+                Validator.ValidateObject(item, validationContext, true);
+            }
+
+            // Keep
+            return base.SaveChanges();
         }
         /*------------------------------------------------------------------*/
         #region Tables
@@ -58,8 +80,22 @@ namespace EFCoreDay02.Project.Context
         public virtual DbSet<Department> Departments { get; set; }
         public virtual DbSet<Instructor> Instructors { get; set; }
         public virtual DbSet<Student> Students { get; set; }
-        public virtual DbSet<Student_Course> Student_Courses { get; set; } 
+        public virtual DbSet<Student_Course> Student_Courses { get; set; }
         #endregion
         /*------------------------------------------------------------------*/
     }
 }
+
+// CreatedOn Time
+// CreatedBy User
+// ModifiedOn
+// ModifiedBy
+// IsDeleted
+// DeletedOn
+
+// LastPasswordChangeAt
+// LastPPChangedAt
+// LastLoginAt
+
+// Identity
+// AppUser : IdentityUser

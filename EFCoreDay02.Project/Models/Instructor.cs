@@ -13,7 +13,7 @@ namespace EFCoreDay02.Project.Models
 
         [Required]
         [MaxLength(50)]
-        [MinLength(3)]
+        [MinLength(3)] // For Validation (DataAnnotations, Fluent Validation)
         public string Ins_Name { get; set; }
 
         [Required]
@@ -21,6 +21,7 @@ namespace EFCoreDay02.Project.Models
         public string Ins_Description { get; set; }
 
         [Column(TypeName = "decimal(8,2)")] // Total 8 => 123456.78
+        [Range(1000,2000)]
         public decimal Salary { get; set; }
 
         [StringLength(250, MinimumLength = 12)]
@@ -28,6 +29,8 @@ namespace EFCoreDay02.Project.Models
 
         [EmailAddress]
         public string Email { get; set; }
+
+        //public bool IsDeleted { get; set; }
         /*------------------------------------------------------------------*/
         // Not in DB
         // Fluent API => Ignore
